@@ -1,0 +1,6 @@
+{
+    "require": {
+        "rych/random": "^0.1.0",
+        "cinetpay-dev/cinetpay-php": "^3.0"
+    }
+}
