@@ -25,7 +25,7 @@ class Compare
         catch(Exception $exception)
         {
            // var_dump($exception);
-            echo "Everything was right\n" . $exception->message;
+            echo "Everything was right\n" . $exception->getMessage();
         }
 
     }
