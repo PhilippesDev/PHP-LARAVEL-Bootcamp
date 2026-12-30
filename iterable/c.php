@@ -14,8 +14,15 @@ echo 'Pic RAM: ' . round(memory_get_peak_usage(true) / 1024 / 1024, 2) . ' Mo' .
 
 function generate_numbers(int $start , int $end) : Generator
 {
-    for($i = $start ; $i <= $end; $i++)
-        yield $i;
+   /*  for($i = $start ; $i <= $end; $i++)
+        yield $i; */
+        echo "Hello";
+        yield $start;
+        echo "World";
+        yield $end;
+
+        return true;
+
 }
 
 $c = generate_numbers(1, 3000000);
@@ -24,9 +31,19 @@ $c = generate_numbers(1, 3000000);
     echo $c->current();
     $c->next();} */
 
-foreach($c as $cc)
+/* foreach($c as $cc)
     {
         echo $cc . PHP_EOL;
-    }
+    } */
 
-echo round(memory_get_peak_usage(true) / 1024 / 1024, 2) ;
+echo $c->current();
+
+$c->next();
+
+echo $c->current();
+
+$c->next();
+
+
+echo $c->getReturn();
+//echo round(memory_get_peak_usage(true) / 1024 / 1024, 2) ;
